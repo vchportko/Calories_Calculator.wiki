@@ -2,4 +2,4 @@
 * **Manage products of day nutrition** - to input the producst user should choose it them from the list and also input the number of eaten food.
 * **Edit products of day nutrition** - if it is neccessary, user can edit previously inputed data.
 * **Revise of the statistics** - user can view the statistics of eaten calories of last week or month.
-![](https://drive.google.com/file/d/0B49PRBdc19JWZ0plaTRoclhRU2M/view?usp=sharing)
+![Use case diagram of the project "Calories Calculator"](https://dl.dropboxusercontent.com/s/iuer8p4n7ugsm8k/Untitled%20Diagram.png?dl=0)
